@@ -1,4 +1,4 @@
-[![Attacks leave traces. I find them. Blue team, SOC and threat detection.](header.png)](https://abdulmuqeetabbasi.github.io)
+[![Try to get past me. Blue team, SOC and threat detection. A fake e-challan message, marked: Scam. Blocked.](header.png)](https://abdulmuqeetabbasi.github.io)
 
 # Abdul Muqeet Abbasi
 
@@ -9,12 +9,12 @@ In summer 2026 I was a cybersecurity intern at the National Forensic Agency.
 
 | Project | What it does | Tested result |
 |---|---|---|
-| **[Blue Team Lab](https://github.com/AbdulMuqeetAbbasi/blue-team-lab)** | Wazuh and Sysmon rules that catch Office macros starting PowerShell | 8 of 8 malicious test events caught, no false alarms |
+| **[Blue Team Lab](https://github.com/AbdulMuqeetAbbasi/blue-team-lab)** | Wazuh and Sysmon rules that catch Office macros starting PowerShell | 8 of 8 malicious test events caught, all 8 harmless ones ignored |
 | **[Eclipse](https://abdulmuqeetabbasi.github.io/projects/eclipse.html)** (final-year project) | Finds malicious code hidden in npm updates | All 80 planted attacks caught, 0 of 33 clean updates blocked |
-| **[Antivenom](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)** | Blocks malicious Python packages before they install | 91.9% of 3,000 unseen malware samples caught |
+| **[Antivenom](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)** | Blocks malicious Python packages before they install | 86% of 1,882 unseen malware samples caught, in an exam with near-copies removed |
 | **[Chaukidar](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)** | Android app that spots scam messages, links and QR codes in English, Urdu and Roman Urdu | 93.6% of scams caught in its first blind test |
 
-Try them in your browser: [send Chaukidar a scam message](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html#try) or [fire the Wazuh rules](https://abdulmuqeetabbasi.github.io/projects/soc-lab.html#try).
+**[Try to get past me](https://abdulmuqeetabbasi.github.io):** write a scam, fire a macro attack, or open a bad Python package, and see what my tools say. It runs in your browser.
 
 ### CTFs
 
