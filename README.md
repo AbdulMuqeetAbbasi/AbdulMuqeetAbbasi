@@ -1,6 +1,6 @@
-# Abdul Muqeet Abbasi
+[![Attacks leave traces. I find them. Blue team, SOC and threat detection.](header.png)](https://abdulmuqeetabbasi.github.io)
 
-**Attacks leave traces. I find them.**
+# Abdul Muqeet Abbasi
 
 Final-year Cyber Security student at COMSATS Islamabad, focused on blue team and SOC work. Graduating June 2027.
 In summer 2026 I was a cybersecurity intern at the National Forensic Agency.
@@ -10,9 +10,11 @@ In summer 2026 I was a cybersecurity intern at the National Forensic Agency.
 | Project | What it does | Tested result |
 |---|---|---|
 | **[Blue Team Lab](https://github.com/AbdulMuqeetAbbasi/blue-team-lab)** | Wazuh and Sysmon rules that catch Office macros starting PowerShell | 8 of 8 malicious test events caught, no false alarms |
-| **Eclipse** (final-year project) | Finds malicious code hidden in npm updates | All 80 planted attacks caught, 0 of 33 clean updates blocked |
-| **Antivenom** | Blocks malicious Python packages before they install | 91.9% of 3,000 unseen malware samples caught |
-| **Chaukidar** | Android app that spots scam messages, links and QR codes in English, Urdu and Roman Urdu | 93.6% of scams caught in its first blind test |
+| **[Eclipse](https://abdulmuqeetabbasi.github.io/projects/eclipse.html)** (final-year project) | Finds malicious code hidden in npm updates | All 80 planted attacks caught, 0 of 33 clean updates blocked |
+| **[Antivenom](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)** | Blocks malicious Python packages before they install | 91.9% of 3,000 unseen malware samples caught |
+| **[Chaukidar](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)** | Android app that spots scam messages, links and QR codes in English, Urdu and Roman Urdu | 93.6% of scams caught in its first blind test |
+
+Try them in your browser: [send Chaukidar a scam message](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html#try) or [fire the Wazuh rules](https://abdulmuqeetabbasi.github.io/projects/soc-lab.html#try).
 
 ### CTFs
 
