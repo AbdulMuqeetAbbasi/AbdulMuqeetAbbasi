@@ -14,7 +14,7 @@ In summer 2026 I was a cybersecurity intern at the National Forensic Agency.
 | **[Antivenom](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)** | Blocks malicious Python packages before they install | 86% of 1,882 unseen malware samples caught, in an exam with near-copies removed |
 | **[Chaukidar](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)** | Android app that spots scam messages, links and QR codes in English, Urdu and Roman Urdu | 93.6% of scams caught in its first blind test |
 
-**[Try to get past me](https://abdulmuqeetabbasi.github.io):** write a scam, fire a macro attack, or open a bad Python package, and see what my tools say. It runs in your browser.
+**[Try to get past me](https://abdulmuqeetabbasi.github.io):** write a scam, fire a macro attack, or open a bad Python package, and see what my tools say. The scam and macro checks run live in your browser; the package scans are recorded.
 
 ### CTFs
 
