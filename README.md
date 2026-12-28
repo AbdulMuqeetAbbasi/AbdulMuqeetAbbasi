@@ -1,4 +1,4 @@
-[![Try to get past me. Blue team, SOC and threat detection. A fake e-challan message, marked: Scam. Blocked.](header.png)](https://abdulmuqeetabbasi.github.io)
+[![Try to get past me. Blue team, SOC and threat detection. A fake e-challan message with a scam link, marked: Blocked.](header.png)](https://abdulmuqeetabbasi.github.io)
 
 # Abdul Muqeet Abbasi
 
@@ -14,7 +14,7 @@ In summer 2026 I was a cybersecurity intern at the National Forensic Agency.
 | **[Antivenom](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)** | Blocks malicious Python packages before they install, with an automated CI gate | 91.9% of 3,000 unseen malware samples caught |
 | **[Chaukidar](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)** | Android app that spots scam messages, links and QR codes in English, Urdu and Roman Urdu | 93.6% of scams caught in its first blind test |
 
-**[Try to get past me](https://abdulmuqeetabbasi.github.io):** write a scam, fire a macro attack, or open a bad Python package, and see what my tools say. The scam and macro checks run live in your browser; the package scans are recorded.
+You can test two of these yourself [on my site](https://abdulmuqeetabbasi.github.io): write a scam message, or fire a macro attack, and see if it gets caught. Both run live in your browser. The Antivenom scans there are recorded.
 
 ### CTFs
 
