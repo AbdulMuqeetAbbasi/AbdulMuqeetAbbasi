@@ -1,8 +1,8 @@
-[![Try to get past me. Blue team, SOC and threat detection. A fake e-challan message with a scam link, marked: Blocked.](header.png)](https://abdulmuqeetabbasi.github.io)
+[![Try to get past me. Three attacks, one after the other: a scam link is blocked, a Python package that steals keys is caught, and a message hidden in the logs for the AI is ignored.](header.svg)](https://abdulmuqeetabbasi.github.io)
 
 # Abdul Muqeet Abbasi
 
-Final-year Cyber Security student at COMSATS Islamabad, focused on blue team and SOC work, security automation and agentic endpoint security. Graduating June 2027.
+Final-year Cyber Security student at COMSATS Islamabad, focused on blue team and SOC work, security automation and agentic AI security. Graduating June 2027.
 In summer 2026 I was a cybersecurity intern at the National Forensic Agency.
 
 **Open to junior SOC and blue team roles** in Islamabad, Rawalpindi or remote. [Portfolio](https://abdulmuqeetabbasi.github.io) · [LinkedIn](https://linkedin.com/in/abdulmuqeetabbasi) · muqeetabdul014@gmail.com
