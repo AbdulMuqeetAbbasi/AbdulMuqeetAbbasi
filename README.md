@@ -32,7 +32,7 @@ Reads the code of a Python package without running it, and has an automated CI g
 [![Chaukidar: 93.6% of scams caught in its first blind test](cards/chaukidar.svg)](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)
 
 Spots scam messages, links and QR codes in English, Urdu and Roman Urdu, on the phone itself.
-**[Try to scam it](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)**, live in your browser
+**[Try to scam it](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)**, live in your browser · [Code and results](https://github.com/AbdulMuqeetAbbasi/chaukidar)
 
 ## Tools
 
