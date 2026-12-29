@@ -5,25 +5,41 @@
 Final-year Cyber Security student at COMSATS Islamabad, focused on blue team and SOC work, security automation and agentic endpoint security. Graduating June 2027.
 In summer 2026 I was a cybersecurity intern at the National Forensic Agency.
 
-### What I've built
+**Open to junior SOC and blue team roles** in Islamabad, Rawalpindi or remote. [Portfolio](https://abdulmuqeetabbasi.github.io) · [LinkedIn](https://linkedin.com/in/abdulmuqeetabbasi) · muqeetabdul014@gmail.com
 
-| Project | What it does | Tested result |
-|---|---|---|
-| **[Blue Team Lab](https://github.com/AbdulMuqeetAbbasi/blue-team-lab)** | Wazuh and Sysmon rules that catch Office macros starting PowerShell | 8 of 8 malicious test events caught, all 8 harmless ones ignored |
-| **[Eclipse](https://abdulmuqeetabbasi.github.io/projects/eclipse.html)** (final-year project) | Finds malicious code hidden in npm updates, and flaws in the MCP servers AI agents use | All 80 planted attacks caught, 0 of 33 clean updates blocked |
-| **[Antivenom](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)** | Blocks malicious Python packages before they install, with an automated CI gate | 91.9% of 3,000 unseen malware samples caught |
-| **[Chaukidar](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)** | Android app that spots scam messages, links and QR codes in English, Urdu and Roman Urdu | 93.6% of scams caught in its first blind test |
+## Projects
 
-You can test two of these yourself [on my site](https://abdulmuqeetabbasi.github.io): write a scam message, or fire a macro attack, and see if it gets caught. Both run live in your browser. The Antivenom scans there are recorded.
+[![Blue Team Lab: false alarms cut from 2,007 to 6](cards/blue-team-lab.svg)](https://github.com/AbdulMuqeetAbbasi/blue-team-lab)
 
-### CTFs
+A recorded attack, followed through Wazuh and Splunk: what happened, how it was noticed, and what would have stopped it. I also tested my rules on a second attack they had never seen, and published that weaker score too.
+**[Code and write-up](https://github.com/AbdulMuqeetAbbasi/blue-team-lab)** · [Play the replay](https://abdulmuqeetabbasi.github.io/projects/soc-lab.html#replay)
+
+[![Hearsay: hidden messages fooled the AI 81% of the time, 4% with my defence](cards/hearsay.svg)](https://github.com/AbdulMuqeetAbbasi/blue-team-lab/tree/main/hearsay)
+
+Attackers can hide messages in logs for the AI that reads them. I tried it on my own AI analyst, then hardened it, and gave the last word to ordinary code and a person. It follows a running Wazuh, and it lost no alarm when I killed it in the middle of its work.
+**[Code and results](https://github.com/AbdulMuqeetAbbasi/blue-team-lab/tree/main/hearsay)**
+
+[![Eclipse: 80 of 80 planted attacks caught](cards/eclipse.svg)](https://abdulmuqeetabbasi.github.io/projects/eclipse.html)
+
+Finds malicious code hidden in npm updates, and known flaws in the MCP servers AI agents use.
+**[How it works](https://abdulmuqeetabbasi.github.io/projects/eclipse.html)**
+
+[![Antivenom: 91.9% of 3,000 unseen malware samples caught](cards/antivenom.svg)](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)
+
+Reads the code of a Python package without running it, and has an automated CI gate.
+**[See three recorded scans](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)**
+
+[![Chaukidar: 93.6% of scams caught in its first blind test](cards/chaukidar.svg)](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)
+
+Spots scam messages, links and QR codes in English, Urdu and Roman Urdu, on the phone itself.
+**[Try to scam it](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)**, live in your browser
+
+## Tools
+
+**Detection:** Wazuh, Splunk, Sysmon, MITRE ATT&CK, Wireshark, Nmap\
+**Systems:** Active Directory, Windows Server, Linux, Docker, GitHub Actions\
+**Code:** Python, SQL
+
+## CTFs
 
 11th place with Team Cyber Tola at CUI Tech Fest 2026. Top 15 in the Cyber Hacktivators Club 19-hour CTF, 2024.
-
-### Tools
-
-Wazuh, Sysmon, Wireshark, Nmap, Active Directory, Windows Server, Linux, Python, SQL, Docker, GitHub Actions
-
-### Contact
-
-[Portfolio](https://abdulmuqeetabbasi.github.io) | [LinkedIn](https://linkedin.com/in/abdulmuqeetabbasi) | muqeetabdul014@gmail.com
