@@ -24,10 +24,10 @@ Attackers can hide messages in logs for the AI that reads them. I tried it on my
 Finds malicious code hidden in npm updates, and known flaws in the MCP servers AI agents use.
 **[How it works](https://abdulmuqeetabbasi.github.io/projects/eclipse.html)**
 
-[![Antivenom: 91.9% of 3,000 unseen malware samples caught](cards/antivenom.svg)](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)
+[![Antivenom: 91.9% of 3,000 unseen malware samples caught](cards/antivenom.svg)](https://github.com/AbdulMuqeetAbbasi/antivenom)
 
-Reads the code of a Python package without running it, and has an automated CI gate.
-**[See three recorded scans](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)**
+Reads the code of a Python package without running it, and has an automated CI gate. A second, harder test is published too, with the weaker score.
+**[Code and results](https://github.com/AbdulMuqeetAbbasi/antivenom)** · [See three recorded scans](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)
 
 [![Chaukidar: 93.6% of scams caught in its first blind test](cards/chaukidar.svg)](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)
 
