@@ -27,12 +27,12 @@ Finds malicious code hidden in npm updates, and known flaws in the MCP servers A
 [![Antivenom: 91.9% of 3,000 unseen malware samples caught](cards/antivenom.svg)](https://github.com/AbdulMuqeetAbbasi/antivenom)
 
 Reads the code of a Python package without running it, and has an automated CI gate. A second, harder test is published too, with the weaker score.
-**[Code and results](https://github.com/AbdulMuqeetAbbasi/antivenom)** · [See three recorded scans](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)
+**[Code samples and results](https://github.com/AbdulMuqeetAbbasi/antivenom)** · [See three recorded scans](https://abdulmuqeetabbasi.github.io/projects/antivenom.html)
 
 [![Chaukidar: 93.6% of scams caught in its first blind test](cards/chaukidar.svg)](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)
 
 Spots scam messages, links and QR codes in English, Urdu and Roman Urdu, on the phone itself.
-**[Try to scam it](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)**, live in your browser · [Code and results](https://github.com/AbdulMuqeetAbbasi/chaukidar)
+**[Try to scam it](https://abdulmuqeetabbasi.github.io/projects/chaukidar.html)**, live in your browser · [Code samples and results](https://github.com/AbdulMuqeetAbbasi/chaukidar)
 
 ## Tools
 
